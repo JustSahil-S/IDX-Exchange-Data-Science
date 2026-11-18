@@ -7,6 +7,14 @@ xgb_fe,"XGBoost (tuned, early stopping), log price",sales_preprocessed_feature_e
 xgb_fe,"XGBoost (tuned, early stopping), log price",sales_preprocessed_feature_engineered.csv,$1.5M-2M,975,,257993.07191325555,193143.99416410257,11.10037470044372,8.75160066006601,-2.2976219512195097
 xgb_fe,"XGBoost (tuned, early stopping), log price",sales_preprocessed_feature_engineered.csv,$2M-3M,728,,409426.4482375728,315128.90013736265,12.935176163196207,10.694211045943309,-5.137732623127285
 xgb_fe,"XGBoost (tuned, early stopping), log price",sales_preprocessed_feature_engineered.csv,>$3M,435,,787382.1030563617,613127.9960919541,15.141642052534344,13.080977777777782,-10.322870799536501
+lgbm_fe,"LightGBM (tuned, early stopping), log price",sales_preprocessed_feature_engineered.csv,overall,9827,0.9188061347254075,238889.0460571952,130564.61609564451,10.277596997060988,7.395870960360634,-0.7550635858295831
+lgbm_fe,"LightGBM (tuned, early stopping), log price",sales_preprocessed_feature_engineered.csv,<$500k,1322,,70502.7669635204,45792.29581902113,11.989998011872183,7.191739904368943,2.7008395179401896
+lgbm_fe,"LightGBM (tuned, early stopping), log price",sales_preprocessed_feature_engineered.csv,$500k-750k,2210,,88912.62194362459,56652.57441772777,9.020156798525852,6.122379144487663,0.11966609479945217
+lgbm_fe,"LightGBM (tuned, early stopping), log price",sales_preprocessed_feature_engineered.csv,$750k-1M,2119,,102085.5866613187,73205.26592981021,8.340390616780487,6.168818768892268,-0.3892653149965618
+lgbm_fe,"LightGBM (tuned, early stopping), log price",sales_preprocessed_feature_engineered.csv,$1M-1.5M,2038,,168302.59415601235,125402.26438561265,10.13028324568314,7.858135333331468,-1.2754901174904705
+lgbm_fe,"LightGBM (tuned, early stopping), log price",sales_preprocessed_feature_engineered.csv,$1.5M-2M,975,,257917.12942069344,192511.65808504954,11.075041745337343,8.821042338345691,-1.723085238977801
+lgbm_fe,"LightGBM (tuned, early stopping), log price",sales_preprocessed_feature_engineered.csv,$2M-3M,728,,407983.05483409535,317004.64805899264,13.023793611676771,10.7154723402754,-5.842347604432476
+lgbm_fe,"LightGBM (tuned, early stopping), log price",sales_preprocessed_feature_engineered.csv,>$3M,435,,789179.449500994,616434.1473401334,15.205354875899937,13.052149013695002,-10.328821644618808
 rf_2yr,"Random forest, log price",sales_preprocessed_2.csv,overall,9849,0.867518460762276,305685.8191301644,159845.7517727455,12.295267619771582,8.277569957481127,0.34280235231124556
 rf_2yr,"Random forest, log price",sales_preprocessed_2.csv,<$500k,1324,,95910.33366824544,53825.07994761431,14.117351682892632,7.5170461375124,3.83708932754503
 rf_2yr,"Random forest, log price",sales_preprocessed_2.csv,$500k-750k,2213,,102909.57575710899,67447.96472266543,10.71636136608948,6.938056546927429,1.8712746274258938
