@@ -1,7 +1,4 @@
-"""Streamlit app: predict a home's ClosePrice with the tuned XGBoost model (xgb_fe) from notebook 05.
 
-Run with: streamlit run app.py
-"""
 
 import numpy as np
 import pandas as pd
@@ -14,7 +11,6 @@ MODEL_NAME = "xgb_fe"
 TRAIN_PATH = DATA_DIR / "processed/sales_preprocessed_feature_engineered.csv"
 RAW_DIR = DATA_DIR / "raw/csv"
 
-# Must match scripts/build_feature_engineered_sales.py and 02_preprocessing.ipynb.
 REFERENCE_YEAR = 2025
 K_NEIGHBORS = 10
 EARTH_RADIUS_KM = 6371
